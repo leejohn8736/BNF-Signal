@@ -184,21 +184,23 @@
   "name": "LB세미콘",
   "entry": 1892.0,
   "entry_date": "2026-12-01",
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-02",
   "stop": 1561.0,
   "target_ema": 2392.9817,
   "target_2r": 2554.0,
-  "days": 0
+  "days": 1,
+  "last_close": 1925.0,
+  "ret_now": 1.74
  },
  {
-  "ticker": "026910.KQ",
-  "name": "광진실업",
-  "entry": 1591.0,
-  "entry_date": "2026-12-01",
-  "last_checked": "2026-12-01",
-  "stop": 1022.0,
-  "target_ema": 1893.6099,
-  "target_2r": 2729.0,
+  "ticker": "056730.KQ",
+  "name": "CNT85",
+  "entry": 649.0,
+  "entry_date": "2026-12-02",
+  "last_checked": "2026-12-02",
+  "stop": 449.0,
+  "target_ema": 775.0262,
+  "target_2r": 1049.0,
   "days": 0
  }
 ]

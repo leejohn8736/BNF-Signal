@@ -1,5 +1,21 @@
 [
  {
+  "ticker": "026910.KQ",
+  "name": "광진실업",
+  "entry": 1591.0,
+  "entry_date": "2026-12-01",
+  "last_checked": "2026-12-02",
+  "stop": 1022.0,
+  "target_ema": 1893.6099,
+  "target_2r": 2729.0,
+  "days": 1,
+  "last_close": 1788.0,
+  "exit": 1889.0364,
+  "exit_date": "2026-12-02",
+  "result": "[익절(25EMA 도달)]",
+  "ret": 18.73
+ },
+ {
   "ticker": "010120.KS",
   "name": "LS ELECTRIC",
   "entry": 120800.0,
