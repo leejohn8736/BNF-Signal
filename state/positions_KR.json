@@ -184,23 +184,25 @@
   "name": "LB세미콘",
   "entry": 1892.0,
   "entry_date": "2026-12-01",
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "stop": 1561.0,
   "target_ema": 2392.9817,
   "target_2r": 2554.0,
-  "days": 1,
-  "last_close": 1925.0,
-  "ret_now": 1.74
+  "days": 2,
+  "last_close": 1999.0,
+  "ret_now": 5.66
  },
  {
   "ticker": "056730.KQ",
   "name": "CNT85",
   "entry": 649.0,
   "entry_date": "2026-12-02",
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "stop": 449.0,
   "target_ema": 775.0262,
   "target_2r": 1049.0,
-  "days": 0
+  "days": 1,
+  "last_close": 597.0,
+  "ret_now": -8.01
  }
 ]
